@@ -1,4 +1,4 @@
-# [Automatic Installation](#Automatic-Installation)
+# Automatic Installation
 ## Cloning Repo
 You can download the repo by clicking [here](https://github.com/SebiAi/custom-nothing-glyph-tools/archive/refs/heads/main.zip).
 Make sure to unzip the [main.zip](https://github.com/SebiAi/custom-nothing-glyph-tools/archive/refs/heads/main.zip) file.
